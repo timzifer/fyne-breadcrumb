@@ -25,13 +25,13 @@ type Nav struct {
 	// It suits saving the [Nav.Route] or updating a window title.
 	OnChanged func()
 
-	bar     *bar
-	top     *fyne.Container // breadcrumb row: the bar, with the trailing element at its right
+	bar      *bar
+	top      *fyne.Container // breadcrumb row: the bar, with the trailing element at its right
 	trailing *fyne.Container // holds the trailing element; its content changes, the layout does not
-	host    *fyne.Container
-	content fyne.CanvasObject
-	stack   []*Layer
-	menu    *openMenu
+	host     *fyne.Container
+	content  fyne.CanvasObject
+	stack    []*Layer
+	menu     *openMenu
 
 	history *history
 	quiet   int  // > 0 while a batch runs
