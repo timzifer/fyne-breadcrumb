@@ -2,6 +2,9 @@
 
 [![CI](https://github.com/timzifer/fyne-breadcrumb/actions/workflows/ci.yml/badge.svg)](https://github.com/timzifer/fyne-breadcrumb/actions/workflows/ci.yml)
 [![Go Reference](https://pkg.go.dev/badge/github.com/timzifer/fyne-breadcrumb.svg)](https://pkg.go.dev/github.com/timzifer/fyne-breadcrumb)
+[![Release](https://img.shields.io/github/v/release/timzifer/fyne-breadcrumb?sort=semver)](https://github.com/timzifer/fyne-breadcrumb/releases)
+[![Go version](https://img.shields.io/github/go-mod/go-version/timzifer/fyne-breadcrumb)](go.mod)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Layered navigation for [Fyne](https://fyne.io) applications: views kept as a
 stack, with a breadcrumb bar of arrow segments on top — in the colours of
